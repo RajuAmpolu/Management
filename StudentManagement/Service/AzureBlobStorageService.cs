@@ -8,7 +8,7 @@ namespace StudentManagement.Services
 {
     public class AzureBlobStorageService : IFileStorageService
     {
-        private readonly BlobContainerClient _containerClient;
+        private readonly BlobContainerClient _containerClient ;
 
         public AzureBlobStorageService(
             IConfiguration configuration)
