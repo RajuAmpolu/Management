@@ -22,5 +22,15 @@ namespace StudentManagement.Controllers
             })
             .ToArray();
         }
+
+        [HttpGet("GetCurrentDateTime")]
+        public IActionResult GetCurrentDateTime()
+        {
+            return Ok(new
+            {
+                message = "CI/CD deployment successful",
+                currentDateTime = DateTime.Now
+            });
+        }
     }
 }
