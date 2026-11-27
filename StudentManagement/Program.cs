@@ -16,6 +16,8 @@ builder.Services.AddScoped<
 
 builder.Services.AddControllers();
 
+builder.Services.AddApplicationInsightsTelemetry();
+
 // Swagger
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
